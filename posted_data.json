@@ -1,9 +1,4 @@
 {
-  "b382fceb17": {
-    "url": "https://www.keralapsc.gov.in/sites/default/files/2026-10/finalkeyforomr___malayalam.pdf",
-    "filename": "PSC_Key_NoWatermark.pdf",
-    "title": " (OMR Answer Key PDF)"
-  },
   "b475935db8": {
     "url": "https://www.keralapsc.gov.in/sites/default/files/2026-10/finalkeyforomr_tamil.pdf",
     "filename": "PSC_Key_NoWatermark.pdf",
@@ -2498,5 +2493,10 @@
     "url": "https://www.keralapsc.gov.in/sites/default/files/2026-12/RL_687_2023_JrInstructor_TGMT_TED.pdf",
     "filename": "Junior_Instruc_RankList_NoWatermark.pdf",
     "title": "Junior Instructor (Ranked List PDF)"
+  },
+  "44a8e48259": {
+    "url": "https://www.keralapsc.gov.in/sites/default/files/2026-12/0242025_14_0_0.pdf",
+    "filename": "High_School_RankList_NoWatermark.pdf",
+    "title": "High School Teacher (Social Science) Malayalam Medium (Ranked List PDF)"
   }
 }
