@@ -1,9 +1,4 @@
 {
-  "bd1fccd90d": {
-    "url": "https://www.keralapsc.gov.in/sites/default/files/2026-10/University%20Assistant%20Tamil.pdf",
-    "filename": "PSC_QP_NoWatermark.pdf",
-    "title": " (Question Paper PDF)"
-  },
   "8ad015dd4d": {
     "url": "https://www.keralapsc.gov.in/sites/default/files/2026-10/Tamil.pdf",
     "filename": "PSC_Key_NoWatermark.pdf",
@@ -2498,5 +2493,10 @@
     "url": "https://www.keralapsc.gov.in/sites/default/files/2026-12/Invalidation%20List-1.pdf",
     "filename": "Confidential_A_ShortList_NoWatermark.pdf",
     "title": "CONFIDENTIAL ASSISTANT GRADE II (Part I - Direct Recruitment) (Short List PDF)"
+  },
+  "fa58b49b1e": {
+    "url": "https://www.keralapsc.gov.in/sites/default/files/2026-12/jphnrl_520_2024.pdf",
+    "filename": "Junior_Public_RankList_NoWatermark.pdf",
+    "title": "JUNIOR PUBLIC HEALTH NURSE GR II  IN HEALTH SERVICES DEPARTMENT (Ranked List PDF)"
   }
 }
