@@ -1,9 +1,4 @@
 {
-  "5e87f01d3c": {
-    "url": "https://www.keralapsc.gov.in/sites/default/files/2026-11/Problist633202508_20261111.pdf",
-    "filename": "Tracer_ShortList_NoWatermark.pdf",
-    "title": "TRACER (Short List PDF)"
-  },
   "c92990359f": {
     "url": "https://www.keralapsc.gov.in/sites/default/files/2026-11/invalidation%20.pdf",
     "filename": "Tracer_ShortList_NoWatermark.pdf",
@@ -2498,5 +2493,10 @@
     "url": "https://www.keralapsc.gov.in/sites/default/files/2026-12/Ranked%20List_0.pdf",
     "filename": "Lineman_RankList_NoWatermark.pdf",
     "title": "LINEMAN (Ranked List PDF)"
+  },
+  "0a9a21a31f": {
+    "url": "https://www.keralapsc.gov.in/sites/default/files/2026-12/rl_117_2025_06.pdf",
+    "filename": "Ayah_Various_RankList_NoWatermark.pdf",
+    "title": "Ayah -Various Departments--in Idukki District (Ranked List PDF)"
   }
 }
